@@ -22,4 +22,8 @@ a,body,button{color:#000}#nav-menu,body{background-color:#ededed}*,.nav-end a.ex
         height: 15px;
         padding: 0 0 0 4px;
     }
+  .nav-end a.expand-btn:hover,
+  .nav-end a.expand-btn:focus-visible {
+    width: 41px;
+  }
 }
