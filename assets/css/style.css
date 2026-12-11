@@ -15,3 +15,11 @@ a,body,button{color:#000}#nav-menu,body{background-color:#ededed}*,.nav-end a.ex
         margin: -7px 0 8px;
     }
 }
+
+@media (max-width: 480px) {
+    .expand-btn .icon, .expand-btn .icon::before {
+        width: 15px;
+        height: 15px;
+        padding: 0 0 0 4px;
+    }
+}
