@@ -209,7 +209,9 @@
 
             if (captchaValue === '') {
 
-                alert('Please enter the captcha code.');
+                 if (!e.defaultPrevented) {
+                  alert('Please enter the captcha code.');
+                }
 
                 captchaField.style.border =
                     '1px solid red';
