@@ -17,6 +17,9 @@
       .aboutUsPage .tab-section .tab {
         margin: -7px 0 8px;
     }
+   .productPage #nav-menu {
+    padding: 9px 0 27px;
+  }
 }
 
 @media (max-width: 480px) {
