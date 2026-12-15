@@ -14,6 +14,20 @@
     "Sort_Order": ""
   },
   {
+    "ID": "NEWS-002",
+    "Status": "Published",
+    "Publish_Date": "46364",
+    "Company": "SpringHill Suites by Marriott Dawsonville",
+    "Location": "Dawsonville, GA",
+    "Category": "",
+    "Description": "Our Techunifi team completed the phone systems and IT services at SpringHill Suites by Marriott Dawsonville, helping the property stay connected with reliable technology for both guests and staff. From the business phone system and network infrastructure to internet, Wi-Fi, user access, and device connectivity, our crew made sure everything was set up and working smoothly. \n<br><br>\nWe’re proud to add another successful project to the Techunifi portfolio. Congratulations to the property team, and we look forward to supporting them for years to come.",
+    "Main_image": "assets/img/about-images/news/shs-ga.webp",
+    "Gallery_Images": "",
+    "Video_URL": "",
+    "Article_Type": "Standard",
+    "Sort_Order": ""
+  },
+  {
     "ID": "NEWS-003",
     "Status": "Published",
     "Publish_Date": "46345",
