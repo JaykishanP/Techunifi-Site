@@ -2,7 +2,7 @@
   {
     "ID": "NEWS-001",
     "Status": "Published",
-    "Publish_Date": "46249",
+    "Publish_Date": "2026-08-15",
     "Company": "Tru by Hilton Meridian",
     "Location": "Meridian, MS",
     "Category": "",
@@ -16,11 +16,11 @@
   {
     "ID": "NEWS-002",
     "Status": "Published",
-    "Publish_Date": "46364",
+    "Publish_Date": "2026-12-8",
     "Company": "SpringHill Suites by Marriott Dawsonville",
     "Location": "Dawsonville, GA",
     "Category": "",
-    "Description": "Our Techunifi team completed the phone systems and IT services at SpringHill Suites by Marriott Dawsonville, helping the property stay connected with reliable technology for both guests and staff. From the business phone system and network infrastructure to internet, Wi-Fi, user access, and device connectivity, our crew made sure everything was set up and working smoothly. \n<br><br>\nWe’re proud to add another successful project to the Techunifi portfolio. Congratulations to the property team, and we look forward to supporting them for years to come.",
+    "Description": "Our Techunifi team successfully completed the full technology project at SpringHill Suites by Marriott Dawsonville, covering Low Voltage (LV), PBX, phones, surveillance, audiovisual (AV), and technology project management.\n<br><br>\nWe’re proud to add another successful project to the Techunifi portfolio. Congratulations to the property team, and we look forward to supporting them for years to come.",
     "Main_image": "assets/img/about-images/news/shs-ga.webp",
     "Gallery_Images": "",
     "Video_URL": "",
@@ -30,7 +30,7 @@
   {
     "ID": "NEWS-003",
     "Status": "Published",
-    "Publish_Date": "46345",
+    "Publish_Date": "2026-11-19",
     "Company": "SpringHill Suites by Marriott Boone",
     "Location": "Boone, NC",
     "Category": "",
@@ -44,7 +44,7 @@
   {
     "ID": "NEWS-004",
     "Status": "Published",
-    "Publish_Date": "46301",
+    "Publish_Date": "2026-10-6",
     "Company": "Home2 Suites by Hilton",
     "Location": "Pittsburg, CA",
     "Category": "",
@@ -58,7 +58,7 @@
   {
     "ID": "NEWS-006",
     "Status": "Published",
-    "Publish_Date": "46314",
+    "Publish_Date": "2026-10-19",
     "Company": "Hyatt Place Asheville Airport",
     "Location": "Arden, NC",
     "Category": "",
