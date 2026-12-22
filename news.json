@@ -2,7 +2,7 @@
   {
     "ID": "NEWS-001",
     "Status": "Published",
-    "Publish_Date": "2026-08-15",
+    "Publish_Date": "46249",
     "Company": "Tru by Hilton Meridian",
     "Location": "Meridian, MS",
     "Category": "",
@@ -16,7 +16,7 @@
   {
     "ID": "NEWS-002",
     "Status": "Published",
-    "Publish_Date": "2026-12-8",
+    "Publish_Date": "46364",
     "Company": "SpringHill Suites by Marriott Dawsonville",
     "Location": "Dawsonville, GA",
     "Category": "",
@@ -30,7 +30,7 @@
   {
     "ID": "NEWS-003",
     "Status": "Published",
-    "Publish_Date": "2026-11-19",
+    "Publish_Date": "46345",
     "Company": "SpringHill Suites by Marriott Boone",
     "Location": "Boone, NC",
     "Category": "",
@@ -44,7 +44,7 @@
   {
     "ID": "NEWS-004",
     "Status": "Published",
-    "Publish_Date": "2026-10-6",
+    "Publish_Date": "46301",
     "Company": "Home2 Suites by Hilton",
     "Location": "Pittsburg, CA",
     "Category": "",
@@ -58,7 +58,7 @@
   {
     "ID": "NEWS-006",
     "Status": "Published",
-    "Publish_Date": "2026-10-19",
+    "Publish_Date": "46314",
     "Company": "Hyatt Place Asheville Airport",
     "Location": "Arden, NC",
     "Category": "",
@@ -72,7 +72,7 @@
   {
     "ID": "NEWS-007",
     "Status": "Published",
-    "Publish_Date": "2026-10-7",
+    "Publish_Date": "46302",
     "Company": "TownePlace Suites by Marriott Norfolk",
     "Location": "Norfolk, VA",
     "Category": "",
@@ -86,7 +86,7 @@
   {
     "ID": "NEWS-008",
     "Status": "Published",
-    "Publish_Date": "2026-12-16",
+    "Publish_Date": "46372",
     "Company": "Hampton Inn by Hilton Washington",
     "Location": "Washington, NC",
     "Category": "",
@@ -100,7 +100,7 @@
   {
     "ID": "NEWS-009",
     "Status": "Published",
-    "Publish_Date": "2026-12-16",
+    "Publish_Date": "46372",
     "Company": "Home2 Suites by Hilton Roanoke",
     "Location": "Roanoke, TX",
     "Category": "",
@@ -114,7 +114,7 @@
   {
     "ID": "NEWS-010",
     "Status": "Published",
-    "Publish_Date": "2026-10-16",
+    "Publish_Date": "46311",
     "Company": "City Express by Marriott Aberdeen",
     "Location": "Aberdeen, MD",
     "Category": "",
@@ -128,7 +128,7 @@
   {
     "ID": "NEWS-011",
     "Status": "Published",
-    "Publish_Date": "2026-12-16",
+    "Publish_Date": "46372",
     "Company": "Holiday Inn Express/Candlewood Suites",
     "Location": "Charlotte, NC",
     "Category": "",
@@ -142,7 +142,7 @@
   {
     "ID": "NEWS-012",
     "Status": "Published",
-    "Publish_Date": "2026-10-15",
+    "Publish_Date": "46310",
     "Company": "Homewood Suites",
     "Location": "Prattville, AL",
     "Category": "",
@@ -156,7 +156,7 @@
   {
     "ID": "NEWS-013",
     "Status": "Published",
-    "Publish_Date": "2026-8-14",
+    "Publish_Date": "46248",
     "Company": "Driftwood Inn",
     "Location": "Mexico Beach, FL",
     "Category": "",
@@ -170,7 +170,7 @@
   {
     "ID": "NEWS-014",
     "Status": "Published",
-    "Publish_Date": "2026-12-10",
+    "Publish_Date": "46366",
     "Company": "Washington Marriott Capitol Hill",
     "Location": "Washington, DC",
     "Category": "",
@@ -184,7 +184,7 @@
   {
     "ID": "NEWS-015",
     "Status": "Published",
-    "Publish_Date": "2026-12-17",
+    "Publish_Date": "46373",
     "Company": "Sitio El Tropicano",
     "Location": "San Antonio, TX",
     "Category": "",
@@ -198,7 +198,7 @@
   {
     "ID": "NEWS-016",
     "Status": "Published",
-    "Publish_Date": "2026-8-17",
+    "Publish_Date": "46251",
     "Company": "AC Moxy Dallas",
     "Location": "Dallas, TX",
     "Category": "",
@@ -212,7 +212,7 @@
   {
     "ID": "NEWS-017",
     "Status": "Published",
-    "Publish_Date": "2026-8-4",
+    "Publish_Date": "46238",
     "Company": "Spark Odessa TX",
     "Location": "Odessa, TX",
     "Category": "",
@@ -226,7 +226,7 @@
   {
     "ID": "NEWS-018",
     "Status": "Published",
-    "Publish_Date": "2026-8-19",
+    "Publish_Date": "46253",
     "Company": "Courtyard by Marriott Atlanta Windy Hill/Ballpark",
     "Location": "Atlanta, GA",
     "Category": "",
@@ -240,7 +240,7 @@
   {
     "ID": "NEWS-030",
     "Status": "Published",
-    "Publish_Date": "2026-5-8",
+    "Publish_Date": "46150",
     "Company": "Hampton Inn Branson on the Strip",
     "Location": "Branson, MO",
     "Category": "",
@@ -254,7 +254,7 @@
   {
     "ID": "NEWS-031",
     "Status": "Published",
-    "Publish_Date": "2026-5-15",
+    "Publish_Date": "46157",
     "Company": "DoubleTree Summerville Nexton",
     "Location": "Summerville, SC",
     "Category": "",
@@ -268,7 +268,7 @@
   {
     "ID": "NEWS-032",
     "Status": "Published",
-    "Publish_Date": "2026-6-4",
+    "Publish_Date": "46177",
     "Company": "Hampton Inn & Suites I-10 East",
     "Location": "Baton Rouge, LA",
     "Category": "",
@@ -282,7 +282,7 @@
   {
     "ID": "NEWS-033",
     "Status": "Published",
-    "Publish_Date": "2026-6-25",
+    "Publish_Date": "46198",
     "Company": "Hampton Inn",
     "Location": "Summersville, WV",
     "Category": "",
@@ -296,7 +296,7 @@
   {
     "ID": "NEWS-034",
     "Status": "Published",
-    "Publish_Date": "2026-8-6",
+    "Publish_Date": "46240",
     "Company": "Homewood Suites Boston/Cambridge (BOSAR)",
     "Location": "Arlington, MA",
     "Category": "",
@@ -310,7 +310,7 @@
   {
     "ID": "NEWS-035",
     "Status": "Published",
-    "Publish_Date": "2026-8-7",
+    "Publish_Date": "46241",
     "Company": "Homewood Suites I-85",
     "Location": "Lawrenceville, GA",
     "Category": "",
@@ -324,7 +324,7 @@
   {
     "ID": "NEWS-036",
     "Status": "Published",
-    "Publish_Date": "2026-11-1",
+    "Publish_Date": "46327",
     "Company": "Hampton Inn Columbia Downtown",
     "Location": "Columbia, PA",
     "Category": "",
@@ -338,7 +338,7 @@
   {
     "ID": "NEWS-037",
     "Status": "Published",
-    "Publish_Date": "2026-6-15",
+    "Publish_Date": "46188",
     "Company": "Fairfield by Marriott Inn & Suites Lumberton",
     "Location": "Lumberton, NC",
     "Category": "",
@@ -352,7 +352,7 @@
   {
     "ID": "NEWS-038",
     "Status": "Published",
-    "Publish_Date": "2026-6-19",
+    "Publish_Date": "46192",
     "Company": "Courtyard by Marriott Jacksonville",
     "Location": "Jacksonville, NC",
     "Category": "",
@@ -366,7 +366,7 @@
   {
     "ID": "NEWS-039",
     "Status": "Published",
-    "Publish_Date": "2026-6-30",
+    "Publish_Date": "46203",
     "Company": "Hampton Inn Bulverde Texas Hill Country",
     "Location": "Spring Branch, TX",
     "Category": "",
@@ -380,7 +380,7 @@
   {
     "ID": "NEWS-040",
     "Status": "Published",
-    "Publish_Date": "2026-7-1",
+    "Publish_Date": "46204",
     "Company": "Tru by Hilton Shippensburg",
     "Location": "Shippensburg, PA",
     "Category": "",
@@ -394,7 +394,7 @@
   {
     "ID": "NEWS-041",
     "Status": "Published",
-    "Publish_Date": "2026-7-2",
+    "Publish_Date": "46205",
     "Company": "Fairfield by Marriott Inn & Suites Davenport",
     "Location": "Davenport, FL",
     "Category": "",
@@ -408,7 +408,7 @@
   {
     "ID": "NEWS-042",
     "Status": "Published",
-    "Publish_Date": "2026-7-10",
+    "Publish_Date": "46213",
     "Company": "Sleep Inn & Suites Hiram - Atlanta Northwest",
     "Location": "Hiram, GA",
     "Category": "",
@@ -422,7 +422,7 @@
   {
     "ID": "NEWS-043",
     "Status": "Published",
-    "Publish_Date": "2026-7-15",
+    "Publish_Date": "46218",
     "Company": "Country Inn & Suites by Radisson",
     "Location": "Albany, GA",
     "Category": "",
@@ -436,7 +436,7 @@
   {
     "ID": "NEWS-044",
     "Status": "Published",
-    "Publish_Date": "2026-8-14",
+    "Publish_Date": "46248",
     "Company": "Hampton Inn & Suites Logan",
     "Location": "Logan, UT",
     "Category": "",
@@ -450,7 +450,7 @@
   {
     "ID": "NEWS-045",
     "Status": "Published",
-    "Publish_Date": "2026-7-1",
+    "Publish_Date": "46204",
     "Company": "Sugar Creek Casino",
     "Location": "Hinton, OK",
     "Category": "",
@@ -464,11 +464,11 @@
   {
     "ID": "NEWS-046",
     "Status": "Published",
-    "Publish_Date": "2026-5-27",
+    "Publish_Date": "46169",
     "Company": "Four Points by Sheraton Savannah Airport",
     "Location": "Savannah, GA",
     "Category": "",
-    "Description": "Our Techunifi team successfully completed a full low-voltage infrastructure project at Four Points by Sheraton Savannah Airport, which included the installation, complete system setup, structured cabling, and rigorous testing for all low-voltage systems to ensure seamless property-wide connectivity and operations.\n\n<br><br>\nWe’re proud to support the Four Points by Sheraton Savannah Airport team and look forward to keeping their communication running reliably",
+    "Description": "Our Techunifi team successfully completed a full low-voltage infrastructure project at Four Points by Sheraton Savannah Airport, which included the installation, complete system setup, structured cabling, and rigorous testing for all low-voltage systems to ensure seamless property-wide connectivity and operations.\n<br><br>\nWe’re proud to support the Four Points by Sheraton Savannah Airport team and look forward to keeping their communication running reliably",
     "Main_image": "assets/img/about-images/news/four-points.webp",
     "Gallery_Images": "",
     "Video_URL": "",
@@ -478,11 +478,11 @@
   {
     "ID": "NEWS-047",
     "Status": "Published",
-    "Publish_Date": "2026-5-27",
+    "Publish_Date": "46169",
     "Company": "Hilton Garden Inn Kansas City Riverside",
     "Location": "Riverside, MO",
     "Category": "",
-    "Description": "Our team recently completed a full suite of technology installations, optimizing the property's overall digital infrastructure for peak performance.\n\n<br><br>Congratulations to the Hilton Garden Inn Kansas City Riverside team, and thank you for trusting Techunifi with your technology needs.",
+    "Description": "Our team recently completed a full suite of technology installations, optimizing the property's overall digital infrastructure for peak performance.\n<br><br>Congratulations to the Hilton Garden Inn Kansas City Riverside team, and thank you for trusting Techunifi with your technology needs.",
     "Main_image": "assets/img/about-images/news/hilton-kansas.webp",
     "Gallery_Images": "",
     "Video_URL": "",
